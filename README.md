@@ -18,13 +18,15 @@ I used Python and Jupyter Notebook for this project.
    python -m pip install -r requirements.txt
    ```
 
-3. Create a folder named `data` in the main project folder.
+3. The dataset is already included in the `data` folder as `fdic_financials_updated.csv`, so there is no need to download it again.
 
-4. Download the FDIC data:
+4. If you want (NOT NEEDED) to download the data directly from the FDIC, you can run:
    ```bash
    python src/download_financials.py
    ```
+   This took me around 9 minutes.
 
+   ```
 5. Open the `notebooks` folder and run these notebooks in order:
    - `01_data_exploration.ipynb`
    - `02_feature_engineering.ipynb`
@@ -40,7 +42,8 @@ I used financial indicators such as Return on Assets (ROA), Return on Equity (RO
 
 Before training the models, I checked for missing values and duplicate records. I kept only records where the next observation was exactly one quarter later, leaving 351,368 records for prediction. Missing feature values were filled using the median from the training data.
 
-The dataset is not uploaded to GitHub. To get the data, run `src/download_financials.py`, which downloads it from the FDIC API and saves it in the `data` folder.
+
+The dataset is included in the `data` folder. I also kept the Python download script in case someone wants to collect the data directly from the FDIC API.
 
 
 ## Methods
