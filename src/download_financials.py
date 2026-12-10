@@ -1,3 +1,7 @@
+# This python code downloads and saves the csv file needed 
+# for this project from the API
+
+
 import pandas as pd
 import requests
 
