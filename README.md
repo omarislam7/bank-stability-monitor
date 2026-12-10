@@ -26,7 +26,6 @@ I used Python and Jupyter Notebook for this project.
    ```
    This took me around 9 minutes.
 
-   ```
 5. Open the `notebooks` folder and run these notebooks in order:
    - `01_data_exploration.ipynb`
    - `02_feature_engineering.ipynb`
