@@ -20,15 +20,17 @@ I used Python and Jupyter Notebook for this project.
 
 3. The dataset is already included in the `data` folder as `fdic_financials_updated.csv`, so there is no need to download it again.
 
-4. If you want (NOT NEEDED) to download the data directly from the FDIC, you can run:
+4. Open the `notebooks` folder in VS Code and run these notebooks in order:
+   - `01_data_exploration.ipynb`
+   - `02_feature_engineering.ipynb`
+
+   Make sure to run the notebooks from the `notebooks` folder because they use relative paths to access the dataset.
+
+5. Optional: If you want to download the data directly from the FDIC again, run this command from the main project folder:
    ```bash
    python src/download_financials.py
    ```
    This took me around 9 minutes.
-
-5. Open the `notebooks` folder and run these notebooks in order:
-   - `01_data_exploration.ipynb`
-   - `02_feature_engineering.ipynb`
 
 The first notebook contains the data exploration and visualizations. The second notebook contains the feature engineering, model training, and evaluation.
 
